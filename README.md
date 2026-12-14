@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Customer-Experience-CX/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Customer-Experience-CX?style=flat-square&color=gold" alt="GitHub stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Customer-Experience-CX/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Customer-Experience-CX?style=flat-square&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Customer-Experience-CX/commits/main"><img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Customer-Experience-CX?style=flat-square&color=blue" alt="Last Commit" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Customer-Experience-CX/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
@@ -61,60 +61,60 @@ The global Customer Experience Management (CXM) market is valued at approximatel
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending):
+Sorted by GitHub_Stars (descending):
 
-- **[Twenty](https://github.com/twentyhq/twenty)** <a href="https://github.com/twentyhq/twenty/stargazers"><img src="https://img.shields.io/github/stars/twentyhq/twenty?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Twenty](https://github.com/twentyhq/twenty)** <a href="https://github.com/twentyhq/twenty/stargazers"><img src="https://img.shields.io/github/stars/twentyhq/twenty?style=social&color=white" alt="GitHub_Stars" /></a>  
   Modern, community-driven open-source CRM platform featuring customizable customer objects, Kanban pipelines, email/calendar sync, and GraphQL/REST APIs.
 
-- **[Odoo](https://github.com/odoo/odoo)** <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Odoo](https://github.com/odoo/odoo)** <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="GitHub_Stars" /></a>  
   Comprehensive open-source suite of business applications uniting CRM, Helpdesk, Live Chat, Marketing Automation, eCommerce, and ERP workflows.
 
-- **[PostHog](https://github.com/PostHog/posthog)** <a href="https://github.com/PostHog/posthog/stargazers"><img src="https://img.shields.io/github/stars/PostHog/posthog?style=social&color=white" alt="GitHub stars" /></a>  
+- **[PostHog](https://github.com/PostHog/posthog)** <a href="https://github.com/PostHog/posthog/stargazers"><img src="https://img.shields.io/github/stars/PostHog/posthog?style=social&color=white" alt="GitHub_Stars" /></a>  
   All-in-one open-source product and digital experience analytics suite combining event funnels, DOM session replay, heatmaps, feature flags, and user surveys.
 
-- **[Chatwoot](https://github.com/chatwoot/chatwoot)** <a href="https://github.com/chatwoot/chatwoot/stargazers"><img src="https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Chatwoot](https://github.com/chatwoot/chatwoot)** <a href="https://github.com/chatwoot/chatwoot/stargazers"><img src="https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white" alt="GitHub_Stars" /></a>  
   Leading open-source omnichannel customer engagement platform uniting website live chat, email, WhatsApp, Instagram, Telegram, SMS, and a self-service Help Center.
 
-- **[Novu](https://github.com/novuhq/novu)** <a href="https://github.com/novuhq/novu/stargazers"><img src="https://img.shields.io/github/stars/novuhq/novu?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Novu](https://github.com/novuhq/novu)** <a href="https://github.com/novuhq/novu/stargazers"><img src="https://img.shields.io/github/stars/novuhq/novu?style=social&color=white" alt="GitHub_Stars" /></a>  
   Open-source notification infrastructure for orchestrating omnichannel customer communications across in-app, email, SMS, push, and chat.
 
-- **[LiveKit](https://github.com/livekit/livekit)** <a href="https://github.com/livekit/livekit/stargazers"><img src="https://img.shields.io/github/stars/livekit/livekit?style=social&color=white" alt="GitHub stars" /></a>  
+- **[LiveKit](https://github.com/livekit/livekit)** <a href="https://github.com/livekit/livekit/stargazers"><img src="https://img.shields.io/github/stars/livekit/livekit?style=social&color=white" alt="GitHub_Stars" /></a>  
   Open-source real-time WebRTC voice and video infrastructure enabling low-latency in-app customer support calls, co-browsing, and conversational AI voice agents.
 
-- **[Matomo](https://github.com/matomo-org/matomo)** <a href="https://github.com/matomo-org/matomo/stargazers"><img src="https://img.shields.io/github/stars/matomo-org/matomo?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Matomo](https://github.com/matomo-org/matomo)** <a href="https://github.com/matomo-org/matomo/stargazers"><img src="https://img.shields.io/github/stars/matomo-org/matomo?style=social&color=white" alt="GitHub_Stars" /></a>  
   Privacy-first open-source web and customer journey analytics platform offering heatmaps, session recordings, funnels, and full data ownership.
 
-- **[Formbricks](https://github.com/formbricks/formbricks)** <a href="https://github.com/formbricks/formbricks/stargazers"><img src="https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Formbricks](https://github.com/formbricks/formbricks)** <a href="https://github.com/formbricks/formbricks/stargazers"><img src="https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white" alt="GitHub_Stars" /></a>  
   Open-source Experience Management (Qualtrics/Medallia alternative) enabling targeted in-app micro-surveys, NPS/CSAT tracking, and user feedback loops.
 
-- **[Mautic](https://github.com/mautic/mautic)** <a href="https://github.com/mautic/mautic/stargazers"><img src="https://img.shields.io/github/stars/mautic/mautic?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Mautic](https://github.com/mautic/mautic)** <a href="https://github.com/mautic/mautic/stargazers"><img src="https://img.shields.io/github/stars/mautic/mautic?style=social&color=white" alt="GitHub_Stars" /></a>  
   World's largest open-source marketing automation and digital experience platform featuring dynamic customer segmentation, multi-channel campaign builders, and lead scoring.
 
-- **[Zammad](https://github.com/zammad/zammad)** <a href="https://github.com/zammad/zammad/stargazers"><img src="https://img.shields.io/github/stars/zammad/zammad?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Zammad](https://github.com/zammad/zammad)** <a href="https://github.com/zammad/zammad/stargazers"><img src="https://img.shields.io/github/stars/zammad/zammad?style=social&color=white" alt="GitHub_Stars" /></a>  
   Modern web-based open-source helpdesk and customer support system offering omnichannel ticketing (email, chat, phone, social), knowledge bases, and SLA workflows.
 
-- **[FreeSWITCH](https://github.com/signalwire/freeswitch)** <a href="https://github.com/signalwire/freeswitch/stargazers"><img src="https://img.shields.io/github/stars/signalwire/freeswitch?style=social&color=white" alt="GitHub stars" /></a>  
+- **[FreeSWITCH](https://github.com/signalwire/freeswitch)** <a href="https://github.com/signalwire/freeswitch/stargazers"><img src="https://img.shields.io/github/stars/signalwire/freeswitch?style=social&color=white" alt="GitHub_Stars" /></a>  
   Industry-standard open-source telephony, IVR, WebRTC, and ACD call-routing engine powering self-hosted cloud contact centers (CCaaS) and omnichannel voice support.
 
-- **[FreeScout](https://github.com/freescout-help-desk/freescout)** <a href="https://github.com/freescout-help-desk/freescout/stargazers"><img src="https://img.shields.io/github/stars/freescout-help-desk/freescout?style=social&color=white" alt="GitHub stars" /></a>  
+- **[FreeScout](https://github.com/freescout-help-desk/freescout)** <a href="https://github.com/freescout-help-desk/freescout/stargazers"><img src="https://img.shields.io/github/stars/freescout-help-desk/freescout?style=social&color=white" alt="GitHub_Stars" /></a>  
   Lightweight, self-hosted open-source help desk and shared inbox (Help Scout alternative) built with PHP/Laravel for fast customer support operations.
 
-- **[RudderStack (`rudder-server`)](https://github.com/rudderlabs/rudder-server)** <a href="https://github.com/rudderlabs/rudder-server/stargazers"><img src="https://img.shields.io/github/stars/rudderlabs/rudder-server?style=social&color=white" alt="GitHub stars" /></a>  
+- **[RudderStack (`rudder-server`)](https://github.com/rudderlabs/rudder-server)** <a href="https://github.com/rudderlabs/rudder-server/stargazers"><img src="https://img.shields.io/github/stars/rudderlabs/rudder-server?style=social&color=white" alt="GitHub_Stars" /></a>  
   Open-source warehouse-first Customer Data Platform collecting real-time customer touchpoints across web/mobile SDKs and routing unified profiles to CX tools.
 
-- **[Pimcore](https://github.com/pimcore/pimcore)** <a href="https://github.com/pimcore/pimcore/stargazers"><img src="https://img.shields.io/github/stars/pimcore/pimcore?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Pimcore](https://github.com/pimcore/pimcore)** <a href="https://github.com/pimcore/pimcore/stargazers"><img src="https://img.shields.io/github/stars/pimcore/pimcore?style=social&color=white" alt="GitHub_Stars" /></a>  
   Open-source enterprise Digital Experience Platform (DXP), PIM, MDM, and Customer Data Platform for managing omnichannel product and customer experiences.
 
-- **[Asterisk](https://github.com/asterisk/asterisk)** <a href="https://github.com/asterisk/asterisk/stargazers"><img src="https://img.shields.io/github/stars/asterisk/asterisk?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Asterisk](https://github.com/asterisk/asterisk)** <a href="https://github.com/asterisk/asterisk/stargazers"><img src="https://img.shields.io/github/stars/asterisk/asterisk?style=social&color=white" alt="GitHub_Stars" /></a>  
   Foundational open-source PBX, VoIP, and contact-center telephony framework enabling custom IVR, call queues, and omnichannel voice routing.
 
-- **[EspoCRM](https://github.com/espocrm/espocrm)** <a href="https://github.com/espocrm/espocrm/stargazers"><img src="https://img.shields.io/github/stars/espocrm/espocrm?style=social&color=white" alt="GitHub stars" /></a>  
+- **[EspoCRM](https://github.com/espocrm/espocrm)** <a href="https://github.com/espocrm/espocrm/stargazers"><img src="https://img.shields.io/github/stars/espocrm/espocrm?style=social&color=white" alt="GitHub_Stars" /></a>  
   Fast, extensible open-source CRM platform for managing customer relationships, support cases, email integration, and automated sales/service workflows.
 
-- **[Dittofeed](https://github.com/dittofeed/dittofeed)** <a href="https://github.com/dittofeed/dittofeed/stargazers"><img src="https://img.shields.io/github/stars/dittofeed/dittofeed?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Dittofeed](https://github.com/dittofeed/dittofeed)** <a href="https://github.com/dittofeed/dittofeed/stargazers"><img src="https://img.shields.io/github/stars/dittofeed/dittofeed?style=social&color=white" alt="GitHub_Stars" /></a>  
   Open-source omnichannel customer engagement and lifecycle messaging platform for automating email, SMS, push, and webhook customer journeys.
 
-- **[Apache Unomi](https://github.com/apache/unomi)** <a href="https://github.com/apache/unomi/stargazers"><img src="https://img.shields.io/github/stars/apache/unomi?style=social&color=white" alt="GitHub stars" /></a>  
+- **[Apache Unomi](https://github.com/apache/unomi)** <a href="https://github.com/apache/unomi/stargazers"><img src="https://img.shields.io/github/stars/apache/unomi?style=social&color=white" alt="GitHub_Stars" /></a>  
   OASIS CDP-compliant open-source Customer Data Platform managing real-time customer profiles, behavioral personalization rules, and GDPR consent governance.
 
 
