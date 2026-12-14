@@ -40,67 +40,24 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global Customer Experience Management (CXM) market is valued at approximately **$15.8B–$26.1B in 2026** (up from ~$14.0B–$22.4B in 2025, growing at ~13%–16% CAGR). The sector is **moderately concentrated at the top**—anchored by enterprise suite giants like Oracle, Salesforce, and Adobe—while remaining **fragmented across specialized point solutions**, verticalized analytics, and regional/open-source alternatives.
+
 ## SaaS/Hosted Platforms
 
-
-
-- **[Salesforce Customer 360](https://salesforce.com)**  
-
-  Enterprise cloud CX and CRM suite uniting Service Cloud, Marketing Cloud, Commerce Cloud, Data Cloud, and autonomous Agentforce AI customer agents.
-
-
-
-- **[Adobe Experience Cloud](https://adobe.com)**  
-
-  Enterprise digital experience platform combining Adobe Experience Manager (AEM), Real-Time CDP, Customer Journey Analytics, and omnichannel campaign orchestration.
-
-
-
-- **[Oracle Customer Experience (CX) Cloud](https://oracle.com)**  
-
-  Integrated cloud CX suite connecting marketing, sales, service, field service, and CPQ directly with back-office Oracle Fusion ERP and supply chain data.
-
-
-
-- **[HubSpot](https://hubspot.com)**  
-
-  Connected customer platform uniting Marketing Hub, Service Hub, Sales Hub, and Content Hub around a unified Smart CRM and AI customer agent suite.
-
-
-
-- **[Zendesk](https://zendesk.com)**  
-
-  Omnichannel customer service and engagement platform offering unified agent workspaces, self-service help centers, workforce management, and AI resolution bots.
-
-
-
-- **[Genesys Cloud CX](https://genesys.com)**  
-
-  All-in-one cloud Contact Center as a Service (CCaaS) and AI experience orchestration platform unifying voice, digital messaging, workforce engagement, and predictive routing.
-
-
-
-- **[Sprinklr](https://sprinklr.com)**  
-
-  Unified Customer Experience Management (Unified-CXM) platform managing enterprise social media engagement, digital contact centers, and brand care across 30+ channels.
-
-
-
-- **[Qualtrics XM](https://qualtrics.com)**  
-
-  Enterprise Experience Management platform capturing omnichannel Voice-of-Customer (VoC) feedback, NPS/CSAT surveys, and AI-driven text/speech sentiment analytics.
-
-
-
-- **[Medallia](https://medallia.com)**  
-
-  Enterprise customer and employee experience cloud analyzing survey signals, contact-center transcripts, and digital session behaviors in real time.
-
-
-
-- **[Freshworks (Freshdesk & Freshchat)](https://freshworks.com)**  
-
-  Cloud customer experience suite combining omnichannel ticketing, conversational messaging, cloud telephony, and Freddy AI self-service workflows.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Oracle Customer Experience (CX) Cloud](https://oracle.com)** | Integrated cloud CX suite connecting marketing, sales, service, field service, and CPQ directly with back-office Oracle Fusion ERP and supply chain data. | Quote-based enterprise contracts (modular per-pillar & user licensing; no public list price) | No self-serve free tier or trial for CX Cloud; sales-led custom demo & PoC only (OCI Free Tier excludes CX SaaS) | ~$57.4B (Oracle FY25 total revenue) |
+| **[Salesforce Customer 360](https://salesforce.com)** | Enterprise cloud CX and CRM suite uniting Service Cloud, Marketing Cloud, Commerce Cloud, Data Cloud, and autonomous Agentforce AI customer agents. | **$25/user/month** (Starter Suite); Enterprise Service Cloud from ~$175/user/month | **30-day free trial** (no credit card required; core features, annual billing required for most paid tiers) | ~$41.53B (FY26 revenue) |
+| **[Adobe Experience Cloud](https://adobe.com)** | Enterprise digital experience platform combining Adobe Experience Manager (AEM), Real-Time CDP, Customer Journey Analytics, and omnichannel campaign orchestration. | **~$22,000–$60,000+/year** (estimated entry for mid-market AEM/Commerce modules; sales-led) | No self-serve free trial; sales-led custom demo / PoC only | ~$28.10B (Adobe FY26 ARR) |
+| **[HubSpot](https://hubspot.com)** | Connected customer platform uniting Marketing Hub, Service Hub, Sales Hub, and Content Hub around a unified Smart CRM and AI customer agent suite. | **$7–$20/seat/month** (Service Hub Starter, annual vs. monthly) | **Free forever plan ($0)**: up to **2 users**, basic ticketing/live chat, HubSpot branding, 1M CRM records (1,000 marketing contacts, 2,000 emails/mo) | ~$3.58B (2026 TTM revenue; FY25: $3.13B) |
+| **[Genesys Cloud CX](https://genesys.com)** | All-in-one cloud Contact Center as a Service (CCaaS) and AI experience orchestration platform unifying voice, digital messaging, workforce engagement, and predictive routing. | **$75/user/month** (CX 1 voice-only, billed annually); **$115/user/month** (CX 2 omnichannel) | No self-serve free trial; sales-led custom demo / PoC via Genesys or certified partners | ~$3.0B ARR ($15B+ private valuation) |
+| **[Zendesk](https://zendesk.com)** | Omnichannel customer service and engagement platform offering unified agent workspaces, self-service help centers, workforce management, and AI resolution bots. | **$19/agent/month** (Support Team, annual); **$55/agent/month** (Suite Team, annual) | **14-day free trial** (no credit card required; defaults to Suite Professional features) | ~$2.0B+ ARR (private) |
+| **[Medallia](https://medallia.com)** | Enterprise customer and employee experience cloud analyzing survey signals, contact-center transcripts, and digital session behaviors in real time. | **~$15,000–$25,000+/year** (estimated SMB/entry EDR-based contract; sales-led) | No self-serve free trial; sales-led personalized demo after EDR volume scoping | ~$1.0B–$1.8B est. annual revenue (private) |
+| **[Qualtrics XM](https://qualtrics.com)** | Enterprise Experience Management platform capturing omnichannel Voice-of-Customer (VoC) feedback, NPS/CSAT surveys, and AI-driven text/speech sentiment analytics. | **$420/month** ($5,040/year, Strategic Research self-serve); ~$30,000/yr median enterprise | **Free forever plan ($0)**: **1 user**, **3 active surveys**, **500 lifetime responses**, 8 basic question types | ~$1.0B+ est. annual revenue ($12.5B–$13B Silver Lake take-private valuation) |
+| **[Freshworks (Freshdesk & Freshchat)](https://freshworks.com)** | Cloud customer experience suite combining omnichannel ticketing, conversational messaging, cloud telephony, and Freddy AI self-service workflows. | **$19/agent/month** (Freshdesk/Freshchat Growth, annual; Freshdesk Omni from $29/agent/mo) | **Free forever plan ($0)**: Freshdesk capped at **1–2 agents** (basic email ticketing); Freshchat capped at **10 agents** (basic web chat, no WhatsApp/automation) | ~$1.0B ARR (FY25: $838.8M) |
+| **[Sprinklr](https://sprinklr.com)** | Unified Customer Experience Management (Unified-CXM) platform managing enterprise social media engagement, digital contact centers, and brand care across 30+ channels. | **~$50,000–$100,000+/year** (base enterprise contracts; ~$2,800–$4,700+/user/yr) | No self-serve free trial (30-day trial deprecated); sales-led custom demo / PoC only | ~$857.2M (FY26 revenue) |
 
 
 
